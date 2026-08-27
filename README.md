@@ -1,7 +1,9 @@
 ## 🎮 Live Demo
 
 [Play Brick Breaker](https://humairasarani.github.io/brick-breaker-game/)
+## 📸 Screenshot
 
+![Brick Breaker Game](brick-breaker-game.png)
 # Brick Breaker Game
 
 A browser-based Brick Breaker game developed using HTML, CSS and JavaScript.
